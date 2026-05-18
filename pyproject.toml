@@ -1,0 +1,10 @@
+[project]
+name = "oq-mais-cai"
+version = "0.1.0"
+description = "Base de conhecimento e análise de recorrência de conteúdos em provas do ENEM e vestibulares."
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

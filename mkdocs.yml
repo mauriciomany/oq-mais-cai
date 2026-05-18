@@ -1,0 +1,14 @@
+site_name: OQ+Cai
+site_description: Base de conhecimento e análise de recorrência de conteúdos em provas do ENEM e vestibulares.
+nav:
+  - Início: index.md
+  - Visão Geral: 00-visao-geral.md
+  - Escopo do MVP: 01-escopo-mvp.md
+  - Fontes de Dados: 02-fontes-de-dados.md
+  - Taxonomia: 03-taxonomia.md
+  - Modelo de Dados: 04-modelo-de-dados.md
+  - Pipeline: 05-pipeline-processamento.md
+  - Classificação: 06-classificacao-questoes.md
+  - Redação: 07-redacao.md
+  - Interface do Aluno: 08-interface-aluno.md
+  - Roadmap: 09-roadmap.md

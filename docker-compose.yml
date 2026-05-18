@@ -1,0 +1,35 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: oq_mais_cai_postgres
+    environment:
+      POSTGRES_DB: oq_mais_cai_db
+      POSTGRES_USER: oq_user
+      POSTGRES_PASSWORD: oq_password
+    ports:
+      - "5433:5432"
+    volumes:
+      - oq_mais_cai_postgres_data:/var/lib/postgresql/data
+      - ./sql:/docker-entrypoint-initdb.d
+
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: oq_mais_cai_pgadmin
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@oqmaiscai.local
+      PGADMIN_DEFAULT_PASSWORD: admin
+    ports:
+      - "5051:80"
+    depends_on:
+      - postgres
+
+  metabase:
+    image: metabase/metabase:latest
+    container_name: oq_mais_cai_metabase
+    ports:
+      - "3001:3000"
+    depends_on:
+      - postgres
+
+volumes:
+  oq_mais_cai_postgres_data:

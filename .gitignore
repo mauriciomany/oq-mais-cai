@@ -1,0 +1,39 @@
+# Ambiente Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Arquivos locais de dados
+data/raw/**
+data/interim/**
+data/processed/**
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# Saídas geradas
+outputs/**
+!outputs/rankings/.gitkeep
+!outputs/dashboards/.gitkeep
+*.log
+
+# Bancos locais
+*.db
+*.sqlite
+*.sqlite3
+
+# PDFs e arquivos grandes
+*.pdf
+*.zip
+*.rar
+
+# Sistema operacional / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Variáveis de ambiente
+.env

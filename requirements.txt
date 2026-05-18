@@ -1,0 +1,12 @@
+pandas
+numpy
+pymupdf
+pdfplumber
+sqlalchemy
+psycopg2-binary
+alembic
+fastapi
+uvicorn
+streamlit
+python-dotenv
+pytest
