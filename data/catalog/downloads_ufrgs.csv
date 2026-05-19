@@ -1,0 +1,5 @@
+instituicao,processo_seletivo,ano,tipo_arquivo,dia,caderno,idioma,url_origem,arquivo_destino,status,tamanho_bytes,sha256,observacao
+UFRGS,Vestibular,2026,prova,,,,,data/raw/ufrgs/2026/ufrgs_2026_prova.pdf,pendente,,,Preencher URL oficial da COPERSE
+UFRGS,Vestibular,2026,gabarito,,,,,data/raw/ufrgs/2026/ufrgs_2026_gabarito.pdf,pendente,,,Preencher URL oficial da COPERSE
+UFRGS,Vestibular,2025,prova,,,,,data/raw/ufrgs/2025/ufrgs_2025_prova.pdf,pendente,,,Preencher URL oficial da COPERSE
+UFRGS,Vestibular,2025,gabarito,,,,,data/raw/ufrgs/2025/ufrgs_2025_gabarito.pdf,pendente,,,Preencher URL oficial da COPERSE

@@ -1,0 +1,5 @@
+instituicao,processo_seletivo,ano,tipo_arquivo,dia,caderno,idioma,url_origem,arquivo_destino,status,tamanho_bytes,sha256,observacao
+ENEM,ENEM,2025,prova,dia_1,azul,portugues,,data/raw/enem/2025/enem_2025_dia_1_caderno_azul.pdf,pendente,,,Preencher URL oficial do Inep quando disponível
+ENEM,ENEM,2025,gabarito,dia_1,azul,portugues,,data/raw/enem/2025/enem_2025_dia_1_gabarito_azul.pdf,pendente,,,Preencher URL oficial do Inep quando disponível
+ENEM,ENEM,2025,prova,dia_2,azul,portugues,,data/raw/enem/2025/enem_2025_dia_2_caderno_azul.pdf,pendente,,,Preencher URL oficial do Inep quando disponível
+ENEM,ENEM,2025,gabarito,dia_2,azul,portugues,,data/raw/enem/2025/enem_2025_dia_2_gabarito_azul.pdf,pendente,,,Preencher URL oficial do Inep quando disponível
